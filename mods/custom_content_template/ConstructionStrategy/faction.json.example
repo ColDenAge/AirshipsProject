@@ -1,0 +1,13 @@
+[
+    {
+        "name": "MyFaction",
+        "charges": ["GEAR", "WHEEL"],
+        "shipTiers": [["MyShipLvl2"], ["MyShipLvl1"]],
+        "shipUpgradeSequences": [["MyShipLvl1", "MyShipLvl2"]],
+        "landshipTiers": [],
+        "landshipUpgradeSequences": [],
+        "buildingTiers": [["MyBuildingLvl1"]],
+        "buildingUpgradeSequences": [],
+        "techs": ["GUNNERY", "RIFLING", "EXPLOSIVES", "MILITARY_TRAINING"]
+    }
+]
